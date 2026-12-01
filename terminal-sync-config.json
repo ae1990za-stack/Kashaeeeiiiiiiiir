@@ -1,0 +1,13 @@
+{
+  "exportedAt": "2026-12-01T21:19:13.820Z",
+  "storeName": "متجر ميزان التجاري",
+  "appUrl": "http://169.254.8.1:3000",
+  "multiPosSync": {
+    "terminalId": "trm_8ba6357c-f909-4a80-a9ef-3555f9628965",
+    "terminalName": "كاشير 1",
+    "role": "standalone",
+    "masterIp": "",
+    "autoSync": true,
+    "authorizedCopies": []
+  }
+}

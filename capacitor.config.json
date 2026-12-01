@@ -1,0 +1,12 @@
+{
+  "appId": "com.mizanpos.store",
+  "appName": "متجر ميزان التجاري",
+  "webDir": "dist",
+  "server": {
+    "url": "http://169.254.8.1:3000",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}

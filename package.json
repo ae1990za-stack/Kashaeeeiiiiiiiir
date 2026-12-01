@@ -1,0 +1,41 @@
+{
+  "name": "mizan-pos-windows-desktop",
+  "version": "2.1.0",
+  "description": "متجر ميزان التجاري — Windows 7/8/10/11/12 (32-bit & 64-bit) Offline Touch Screen POS",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win-all": "electron-builder --win --ia32 --x64",
+    "build:win-32": "electron-builder --win --ia32",
+    "build:win-64": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.mizanpos.desktop",
+    "productName": "متجر ميزان التجاري",
+    "directories": {
+      "output": "release-win"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        }
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "^24.13.3"
+  }
+}
